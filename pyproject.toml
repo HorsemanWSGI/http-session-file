@@ -40,4 +40,4 @@ Homepage = "https://github.com/HorsemanWSGI/http-session-file"
 where = ["src"]
 
 [tool.setuptools.dynamic]
-readme = {file = ["README.rst", "docs/HISTORY.rst"], content-type = "text/x-rst"}
+readme = {file = ["README.md", "docs/HISTORY.md"], content-type = "text/markdown"}
