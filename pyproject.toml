@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "http_session_file"
-version = "0.3"
+version = "0.3.1"
 description = "Session handling using files as storage"
 authors = [
     {name = "Souheil Chelfouh", email = "trollfot@gmail.com"},

@@ -1,5 +1,9 @@
 ## Changelog
 
+### 0.3.1 (2026-12-24)
+
+- The documentation is now written in Markdown.
+
 ### 0.3 (2026-12-24)
 
 - Requires Python 3.11 or newer and `http_session` 0.3 or newer.
