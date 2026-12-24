@@ -1,7 +1,7 @@
 Changelog
 =========
 
-0.3 (unreleased)
+0.3 (2026-12-24)
 ----------------
 
 - Requires Python 3.11 or newer and ``http_session`` 0.3 or newer.
@@ -16,4 +16,4 @@ Changelog
 0.1 (2021-11-08)
 ----------------
 
-- Fork-evolution of `cromlech.sessions.file`
+- Fork-evolution of ``cromlech.sessions.file``
